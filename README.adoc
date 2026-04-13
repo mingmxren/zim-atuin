@@ -1,0 +1,7 @@
+= zim-atuin
+
+https://github.com/zimfw/zimfw[zim module] for https://github.com/atuinsh/atuin[atuin].
+
+== Features
+
+* Caches `atuin init zsh` output, auto-regenerated on version change
